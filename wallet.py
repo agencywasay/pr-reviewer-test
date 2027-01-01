@@ -5,5 +5,11 @@ def withdraw(account, amount):
 
 
 def deposit(account, amount):
-    account.balance -= amount
+    account.balance += amount
     return account.balance
+
+
+def transfer(sender, receiver, amount):
+    if sender.balance >= amount:
+        sender.balance -= amount
+        receiver.balance -= amount
